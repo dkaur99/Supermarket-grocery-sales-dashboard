@@ -8,8 +8,9 @@ Supermart Grocery Sales dataset provided by SapphireIQ as part of my internship 
 Microsoft Excel (Pivot Tables, Pivot Charts, Scatter Chart, Bar Charts, Column Charts, Slicers, Dashboard Creation)
 
 ## Dashboard Preview
-![Supermart Grocery Sales Dashboard]( <img width="1241" height="810" alt="Screenshot 2026-12-15 175734" src="https://github.com/user-attachments/assets/1aff3083-1cce-40c3-ab14-f2e2ffb3e67e" />
+( <img width="1241" height="810" alt="Screenshot 2026-12-15 175734" src="https://github.com/user-attachments/assets/1aff3083-1cce-40c3-ab14-f2e2ffb3e67e" />
 )
+
 [Supermart Grocery Sales - Retail Analytics Dataset.pdf](https://github.com/user-attachments/files/36381971/NEW.Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.pdf)
 
 ## What I Did
@@ -29,4 +30,6 @@ Microsoft Excel (Pivot Tables, Pivot Charts, Scatter Chart, Bar Charts, Column C
 
 ## Excel Workbook
 [NEW Supermart Grocery Sales - Retail Analytics Dataset.xlsx](https://github.com/user-attachments/files/36382097/NEW.Supermart.Grocery.Sales.-.Retail.Analytics.Dataset.xlsx)
+
+
 Note: The dashboard also includes five key insights and four business recommendations derived from the analysis.
